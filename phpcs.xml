@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<ruleset name="MyProject">
+    <description>PSR-12 coding standard for my project</description>
+    
+    <!-- Используем стандарт PSR-12 -->
+    <rule ref="PSR12"/>
+    
+    <!-- Проверяем папку src -->
+    <file>src/</file>
+    
+    <!-- Исключаем папку vendor -->
+    <exclude-pattern>vendor/*</exclude-pattern>
+    <exclude-pattern>runtime/*</exclude-pattern>
+    
+    <!-- Кодировка UTF-8 -->
+    <arg name="encoding" value="utf-8"/>
+    
+    <!-- Показывать прогресс -->
+    <arg value="p"/>
+</ruleset>

@@ -1,0 +1,30 @@
+{
+    "name": "vildan/dentistry",
+    "description": "Стоматология Вильдан",
+    "require": {
+        "php": ">=8.1",
+        "vlucas/phpdotenv": "^5.6",
+        "monolog/monolog": "^3.5",
+        "cboden/ratchet": "^0.4.4",
+        "guzzlehttp/psr7": "^2.10",
+        "nyholm/psr7": "^1.8",
+        "nyholm/psr7-server": "^1.1",
+        "psr/http-server-middleware": "^1.0"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^3.10",
+        "phpcompatibility/php-compatibility": "^9.3",
+        "phpunit/phpunit": "^13.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "scripts": {
+        "cs-check": "phpcs --standard=PSR12 src/",
+        "cs-fix": "phpcbf --standard=PSR12 src/",
+        "phpcompat": "phpcs --standard=PHPCompatibility src/ --runtime-set testVersion 8.1-8.5",
+        "test": "phpunit"
+    }
+}

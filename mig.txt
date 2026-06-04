@@ -1,0 +1,163 @@
+1. Контроллеры (PSR-7/PSR-15 миграция)
+Файл: src/Controllers/AuthController.php
+
+Что исправлено	Было	Стало
+Сигнатура метода	public function loginForm(array $params = []): void	public function loginForm(ServerRequestInterface $request, ResponseInterface $response, array $params = []): ResponseInterface
+Вывод HTML	include __DIR__ . '/../Views/header.php';	ob_start(); include ...; $html = ob_get_clean(); return $this->htmlResponse($html);
+Получение POST данных	$phone = $params['phone'] ?? '';	$postData = $request->getParsedBody(); $phone = $postData['phone'] ?? '';
+Ошибки	$this->showError(...)	$this->setFlash(...); return $this->redirect(...);
+Файл: src/Controllers/DoctorsController.php
+
+Что исправлено	Было	Стало
+Сигнатура метода	public function index(array $params = []): void	public function index(ServerRequestInterface $request, ResponseInterface $response, array $params = []): ResponseInterface
+GET параметры	$_GET['date']	$request->getQueryParams()['date']
+POST параметры	$_POST['doctor_id']	$request->getParsedBody()['doctor_id']
+Успешное сообщение	$this->showSuccess(...)	$this->setFlash('success', ...); return $this->redirect(...);
+Файл: src/Controllers/DoctorAuthController.php
+
+Что исправлено	Было	Стало
+Сигнатура метода	public function loginForm(array $params = []): void	public function loginForm(ServerRequestInterface $request, ResponseInterface $response, array $params = []): ResponseInterface
+POST данные	$doctorId = (int)($params['doctor_id'] ?? 0);	$postData = $request->getParsedBody(); $doctorId = (int)($postData['doctor_id'] ?? 0);
+2. Созданы новые файлы PSR-7/PSR-15
+Файл	Назначение
+src/Core/Request.php	Обёртка для PSR-7 запроса (создание из глобальных переменных)
+src/Core/Response.php	PSR-7 ответ с методами json(), html(), redirect(), text()
+src/Middleware/MiddlewareInterface.php	Интерфейс для PSR-15 middleware
+3. Заменены существующие файлы
+Файл	Что изменено
+src/Core/Router.php	Теперь реализует RequestHandlerInterface, добавлен addMiddleware(), dispatch(), поддержка PSR-7
+src/Core/Controller.php	Добавлены $request и $response свойства, методы jsonResponse(), htmlResponse(), textResponse()
+src/Middleware/RequestLoggerMiddleware.php	Теперь реализует MiddlewareInterface (PSR-15)
+public/index.php	Создание PSR-7 запроса через Request::createFromGlobals(), добавление middleware в роутер
+4. Установлены пакеты Composer
+bash
+composer require guzzlehttp/psr7
+composer require nyholm/psr7
+composer require nyholm/psr7-server
+composer require psr/http-server-middleware
+composer require psr/http-message
+composer require psr/http-server-handler
+5. Исправлены стили чата (CSS)
+Файл: public/css/style.css
+
+Что исправлено	Было	Стало
+Расположение сообщений	float: right/left с проблемами	margin-left: auto / margin-right: auto
+Цвет имени в чужих сообщениях	Зелёный (#2e7d32)	Синий (#1565c0)
+Цвет имени в своих сообщениях	Зелёный	Белый (#ffffff)
+ 6. Исправлен вывод свободного времени
+Файл: src/Controllers/DoctorsController.php
+
+Что исправлено	Описание
+Выбор даты	Пользователь сначала выбирает дату, затем показывает свободное время
+Скрытие занятого времени	В выпадающем списке показываются только свободные часы (через Doctor::getAvailableHours())
+
+C:\Users\rajha\OneDrive\Рабочий стол\project_php>composer require psr/http-message psr/http-server-handler psr/http-server-middleware
+Composer could not detect the root package (vildan/dentistry) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+
+In CurlDownloader.php line 401:
+                                                                                                                           
+  curl error 28 while downloading https://repo.packagist.org/packages.json: Connection timed out after 10002 milliseconds  
+                                                                                                                           
+
+require [--dev] [--dry-run] [--prefer-source] [--prefer-dist] [--prefer-install PREFER-INSTALL] [--fixed] [--no-suggest] [--no-progress] [--no-update] [--no-install] [--no-audit] [--audit-format AUDIT-FORMAT] [--no-security-blocking] [--update-no-dev] [-w|--update-with-dependencies] [-W|--update-with-all-dependencies] [--with-dependencies] [--with-all-dependencies] [--ignore-platform-req IGNORE-PLATFORM-REQ] [--ignore-platform-reqs] [--prefer-stable] [--prefer-lowest] [-m|--minimal-changes] [--sort-packages] [-o|--optimize-autoloader] [-a|--classmap-authoritative] [--apcu-autoloader] [--apcu-autoloader-prefix APCU-AUTOLOADER-PREFIX] [--] [<packages>...]
+
+
+C:\Users\rajha\OneDrive\Рабочий стол\project_php>composer require guzzlehttp/psr7
+Composer could not detect the root package (vildan/dentistry) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+./composer.json has been updated
+Composer could not detect the root package (vildan/dentistry) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+Running composer update guzzlehttp/psr7
+Loading composer repositories with package information
+Updating dependencies
+Nothing to modify in lock file
+Writing lock file
+Installing dependencies from lock file (including require-dev)
+Nothing to install, update or remove
+Generating autoload files
+43 packages you are using are looking for funding.
+Use the `composer fund` command to find out more!
+No security vulnerability advisories found.
+Using version ^2.10 for guzzlehttp/psr7
+
+C:\Users\rajha\OneDrive\Рабочий стол\project_php>composer require nyholm/psr7
+Composer could not detect the root package (vildan/dentistry) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+./composer.json has been updated
+Composer could not detect the root package (vildan/dentistry) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+Running composer update nyholm/psr7
+Loading composer repositories with package information
+Updating dependencies
+Lock file operations: 1 install, 0 updates, 0 removals
+  - Locking nyholm/psr7 (1.8.2)
+Writing lock file
+Installing dependencies from lock file (including require-dev)
+Package operations: 1 install, 0 updates, 0 removals
+  - Downloading nyholm/psr7 (1.8.2)
+  - Installing nyholm/psr7 (1.8.2): Extracting archive
+Generating autoload files
+44 packages you are using are looking for funding.
+Use the `composer fund` command to find out more!
+No security vulnerability advisories found.
+Using version ^1.8 for nyholm/psr7
+
+C:\Users\rajha\OneDrive\Рабочий стол\project_php>composer require nyholm/psr7-server
+Composer could not detect the root package (vildan/dentistry) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+./composer.json has been updated
+Composer could not detect the root package (vildan/dentistry) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+Running composer update nyholm/psr7-server
+Loading composer repositories with package information
+Updating dependencies
+Lock file operations: 1 install, 0 updates, 0 removals
+  - Locking nyholm/psr7-server (1.1.0)
+Writing lock file
+Installing dependencies from lock file (including require-dev)
+Package operations: 1 install, 0 updates, 0 removals
+  - Downloading nyholm/psr7-server (1.1.0)
+  - Installing nyholm/psr7-server (1.1.0): Extracting archive
+Generating autoload files
+45 packages you are using are looking for funding.
+Use the `composer fund` command to find out more!
+No security vulnerability advisories found.
+Using version ^1.1 for nyholm/psr7-server
+
+C:\Users\rajha\OneDrive\Рабочий стол\project_php>composer require psr/http-server-middleware
+Composer could not detect the root package (vildan/dentistry) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+https://repo.packagist.org could not be fully loaded (curl error 28 while downloading https://repo.packagist.org/packages.json: Connection timed out after 10014 milliseconds), package information was loaded from the local cache and may be out of date
+
+In CurlDownloader.php line 401:
+                                                                   
+  curl error 28 while downloading https://repo.packagist.org/p2/p  
+  sr/http-server-middleware.json: Connection timed out after 1000  
+  2 milliseconds                                                   
+                                                                   
+
+require [--dev] [--dry-run] [--prefer-source] [--prefer-dist] [--prefer-install PREFER-INSTALL] [--fixed] [--no-suggest] [--no-progress] [--no-update] [--no-install] [--no-audit] [--audit-format AUDIT-FORMAT] [--no-security-blocking] [--update-no-dev] [-w|--update-with-dependencies] [-W|--update-with-all-dependencies] [--with-dependencies] [--with-all-dependencies] [--ignore-platform-req IGNORE-PLATFORM-REQ] [--ignore-platform-reqs] [--prefer-stable] [--prefer-lowest] [-m|--minimal-changes] [--sort-packages] [-o|--optimize-autoloader] [-a|--classmap-authoritative] [--apcu-autoloader] [--apcu-autoloader-prefix APCU-AUTOLOADER-PREFIX] [--] [<packages>...]
+
+
+C:\Users\rajha\OneDrive\Рабочий стол\project_php>composer config -g disable-tls false
+Composer could not detect the root package (vildan/dentistry) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+
+C:\Users\rajha\OneDrive\Рабочий стол\project_php>composer config -g secure-http false
+Composer could not detect the root package (vildan/dentistry) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+
+C:\Users\rajha\OneDrive\Рабочий стол\project_php>composer require psr/http-server-middleware
+Composer could not detect the root package (vildan/dentistry) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+./composer.json has been updated
+Composer could not detect the root package (vildan/dentistry) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+Running composer update psr/http-server-middleware
+Loading composer repositories with package information
+Updating dependencies
+Lock file operations: 2 installs, 0 updates, 0 removals
+  - Locking psr/http-server-handler (1.0.2)
+  - Locking psr/http-server-middleware (1.0.2)
+Writing lock file
+Installing dependencies from lock file (including require-dev)
+Package operations: 2 installs, 0 updates, 0 removals
+  - Downloading psr/http-server-handler (1.0.2)
+  - Downloading psr/http-server-middleware (1.0.2)
+  - Installing psr/http-server-handler (1.0.2): Extracting archive
+  - Installing psr/http-server-middleware (1.0.2): Extracting archive
+Generating autoload files
+45 packages you are using are looking for funding.
+Use the `composer fund` command to find out more!
+No security vulnerability advisories found.
+Using version ^1.0 for psr/http-server-middleware

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <title>Dashboard for C:\Users\rajha\OneDrive\Рабочий стол\project_php\src\Controllers</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="../_css/bootstrap.min.css?v=14.1.9" rel="stylesheet" type="text/css">
+  <link href="../_css/style.css?v=14.1.9" rel="stylesheet" type="text/css">
+  <link href="../_css/custom.css" rel="stylesheet" type="text/css">
+ </head>
+ <body>
+  <header>
+   <div class="container-fluid">
+    <div class="row">
+     <div class="col-md-12">
+      <nav aria-label="breadcrumb">
+       <ol class="breadcrumb">
+         <li class="breadcrumb-item"><a href="../index.html">C:\Users\rajha\OneDrive\Рабочий стол\project_php\src</a></li>
+         <li class="breadcrumb-item"><a href="index.html">Controllers</a></li>
+         <li class="breadcrumb-item active">(Dashboard)</li>
+
+       </ol>
+      </nav>
+     </div>
+    </div>
+   </div>
+  </header>
+  <div class="container-fluid">
+   <div class="row dashboard-row">
+    <div class="col-md-6">
+     <h3>Classes</h3>
+     <p class="text-muted small">Bubble size = executable lines. Hover for details, click to navigate.</p>
+     <div class="file-coverage-chart">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid meet">
+ <style>
+  .bubble-success { fill: var(--phpunit-success-bar); opacity: 0.7; }
+  .bubble-warning { fill: var(--phpunit-warning-bar); opacity: 0.7; }
+  .bubble-danger { fill: var(--phpunit-danger-bar); opacity: 0.7; }
+  .bubble-success:hover, .bubble-warning:hover, .bubble-danger:hover { opacity: 1; stroke: var(--bs-emphasis-color); stroke-width: 1.5; }
+  .chart-grid { stroke: var(--bs-border-color); stroke-width: 0.5; stroke-dasharray: 4,4; opacity: 0.5; }
+  .chart-axis { stroke: var(--bs-border-color); stroke-width: 1; }
+  .chart-label { fill: var(--bs-body-color); font-size: 11px; font-family: var(--bs-font-sans-serif, sans-serif); }
+  .chart-title { fill: var(--bs-body-color); font-size: 12px; font-family: var(--bs-font-sans-serif, sans-serif); }
+ </style>
+ <line x1="60.0" y1="20" x2="60.0" y2="350" class="chart-grid"/>
+ <text x="60.0" y="368" text-anchor="middle" class="chart-label">0%</text>
+ <line x1="204.0" y1="20" x2="204.0" y2="350" class="chart-grid"/>
+ <text x="204.0" y="368" text-anchor="middle" class="chart-label">20%</text>
+ <line x1="348.0" y1="20" x2="348.0" y2="350" class="chart-grid"/>
+ <text x="348.0" y="368" text-anchor="middle" class="chart-label">40%</text>
+ <line x1="492.0" y1="20" x2="492.0" y2="350" class="chart-grid"/>
+ <text x="492.0" y="368" text-anchor="middle" class="chart-label">60%</text>
+ <line x1="636.0" y1="20" x2="636.0" y2="350" class="chart-grid"/>
+ <text x="636.0" y="368" text-anchor="middle" class="chart-label">80%</text>
+ <line x1="780.0" y1="20" x2="780.0" y2="350" class="chart-grid"/>
+ <text x="780.0" y="368" text-anchor="middle" class="chart-label">100%</text>
+ <line x1="60" y1="350.0" x2="780" y2="350.0" class="chart-grid"/>
+ <text x="52" y="350.0" text-anchor="end" dominant-baseline="middle" class="chart-label">0</text>
+ <line x1="60" y1="267.5" x2="780" y2="267.5" class="chart-grid"/>
+ <text x="52" y="267.5" text-anchor="end" dominant-baseline="middle" class="chart-label">10</text>
+ <line x1="60" y1="185.0" x2="780" y2="185.0" class="chart-grid"/>
+ <text x="52" y="185.0" text-anchor="end" dominant-baseline="middle" class="chart-label">20</text>
+ <line x1="60" y1="102.5" x2="780" y2="102.5" class="chart-grid"/>
+ <text x="52" y="102.5" text-anchor="end" dominant-baseline="middle" class="chart-label">30</text>
+ <line x1="60" y1="20.0" x2="780" y2="20.0" class="chart-grid"/>
+ <text x="52" y="20.0" text-anchor="end" dominant-baseline="middle" class="chart-label">40</text>
+ <line x1="60" y1="20" x2="60" y2="350" class="chart-axis"/>
+ <line x1="60" y1="350" x2="780" y2="350" class="chart-axis"/>
+ <text x="420.0" y="395" text-anchor="middle" class="chart-title">Line Coverage (%)</text>
+ <text x="15" y="185.0" text-anchor="middle" transform="rotate(-90, 15, 185.0)" class="chart-title">Cyclomatic Complexity</text>
+ <a href="DoctorsController.php.html#16"><circle cx="678.4" cy="119.0" r="20.0" class="bubble-warning"><title>App\Controllers\DoctorsController — Coverage: 85.9% | Lines: 163 | Complexity: 28</title></circle></a>
+ <a href="DoctorAuthController.php.html#14"><circle cx="373.5" cy="193.2" r="19.0" class="bubble-danger"><title>App\Controllers\DoctorAuthController — Coverage: 43.5% | Lines: 147 | Complexity: 19</title></circle></a>
+ <a href="AuthController.php.html#13"><circle cx="538.0" cy="218.0" r="17.1" class="bubble-warning"><title>App\Controllers\AuthController — Coverage: 66.4% | Lines: 119 | Complexity: 16</title></circle></a>
+ <a href="AccountController.php.html#13"><circle cx="399.2" cy="152.0" r="16.0" class="bubble-danger"><title>App\Controllers\AccountController — Coverage: 47.1% | Lines: 104 | Complexity: 24</title></circle></a>
+ <a href="ApiChatController.php.html#13"><circle cx="686.7" cy="251.0" r="11.5" class="bubble-warning"><title>App\Controllers\ApiChatController — Coverage: 87.0% | Lines: 54 | Complexity: 12</title></circle></a>
+ <a href="ChatController.php.html#14"><circle cx="633.3" cy="292.2" r="11.5" class="bubble-warning"><title>App\Controllers\ChatController — Coverage: 79.6% | Lines: 54 | Complexity: 7</title></circle></a>
+ <a href="HomeController.php.html#13"><circle cx="780.0" cy="300.5" r="11.0" class="bubble-success"><title>App\Controllers\HomeController — Coverage: 100.0% | Lines: 49 | Complexity: 6</title></circle></a>
+</svg>
+     </div>
+    </div>
+    <div class="col-md-6 dashboard-column">
+     <h3>&nbsp;</h3>
+     <p class="text-muted small">Sorted by descending CRAP (Change Risk Anti-Patterns) index.</p>
+     <div class="scrollbox">
+<table class="table">
+ <thead>
+  <tr>
+   <th>Class</th>
+   <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+   <th class="text-right">Coverage</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr><td><a href="AccountController.php.html#13">App\Controllers\AccountController</a></td><td class="text-right">109.19</td><td class="text-right">47.1%</td></tr>
+  <tr><td><a href="DoctorAuthController.php.html#14">App\Controllers\DoctorAuthController</a></td><td class="text-right">83.98</td><td class="text-right">43.5%</td></tr>
+  <tr><td><a href="DoctorsController.php.html#16">App\Controllers\DoctorsController</a></td><td class="text-right">30.20</td><td class="text-right">85.9%</td></tr>
+  <tr><td><a href="AuthController.php.html#13">App\Controllers\AuthController</a></td><td class="text-right">25.72</td><td class="text-right">66.4%</td></tr>
+  <tr><td><a href="ApiChatController.php.html#13">App\Controllers\ApiChatController</a></td><td class="text-right">12.31</td><td class="text-right">87.0%</td></tr>
+  <tr><td><a href="ChatController.php.html#14">App\Controllers\ChatController</a></td><td class="text-right">7.41</td><td class="text-right">79.6%</td></tr>
+  <tr><td><a href="HomeController.php.html#13">App\Controllers\HomeController</a></td><td class="text-right">6</td><td class="text-right">100.0%</td></tr>
+ </tbody>
+</table>
+     </div>
+    </div>
+   </div>
+   <div class="row dashboard-row">
+    <div class="col-md-6">
+     <h3>Methods</h3>
+     <p class="text-muted small">Bubble size = executable lines. Hover for details, click to navigate.</p>
+     <div class="file-coverage-chart">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid meet">
+ <style>
+  .bubble-success { fill: var(--phpunit-success-bar); opacity: 0.7; }
+  .bubble-warning { fill: var(--phpunit-warning-bar); opacity: 0.7; }
+  .bubble-danger { fill: var(--phpunit-danger-bar); opacity: 0.7; }
+  .bubble-success:hover, .bubble-warning:hover, .bubble-danger:hover { opacity: 1; stroke: var(--bs-emphasis-color); stroke-width: 1.5; }
+  .chart-grid { stroke: var(--bs-border-color); stroke-width: 0.5; stroke-dasharray: 4,4; opacity: 0.5; }
+  .chart-axis { stroke: var(--bs-border-color); stroke-width: 1; }
+  .chart-label { fill: var(--bs-body-color); font-size: 11px; font-family: var(--bs-font-sans-serif, sans-serif); }
+  .chart-title { fill: var(--bs-body-color); font-size: 12px; font-family: var(--bs-font-sans-serif, sans-serif); }
+ </style>
+ <line x1="60.0" y1="20" x2="60.0" y2="350" class="chart-grid"/>
+ <text x="60.0" y="368" text-anchor="middle" class="chart-label">0%</text>
+ <line x1="204.0" y1="20" x2="204.0" y2="350" class="chart-grid"/>
+ <text x="204.0" y="368" text-anchor="middle" class="chart-label">20%</text>
+ <line x1="348.0" y1="20" x2="348.0" y2="350" class="chart-grid"/>
+ <text x="348.0" y="368" text-anchor="middle" class="chart-label">40%</text>
+ <line x1="492.0" y1="20" x2="492.0" y2="350" class="chart-grid"/>
+ <text x="492.0" y="368" text-anchor="middle" class="chart-label">60%</text>
+ <line x1="636.0" y1="20" x2="636.0" y2="350" class="chart-grid"/>
+ <text x="636.0" y="368" text-anchor="middle" class="chart-label">80%</text>
+ <line x1="780.0" y1="20" x2="780.0" y2="350" class="chart-grid"/>
+ <text x="780.0" y="368" text-anchor="middle" class="chart-label">100%</text>
+ <line x1="60" y1="350.0" x2="780" y2="350.0" class="chart-grid"/>
+ <text x="52" y="350.0" text-anchor="end" dominant-baseline="middle" class="chart-label">0</text>
+ <line x1="60" y1="240.0" x2="780" y2="240.0" class="chart-grid"/>
+ <text x="52" y="240.0" text-anchor="end" dominant-baseline="middle" class="chart-label">5</text>
+ <line x1="60" y1="130.0" x2="780" y2="130.0" class="chart-grid"/>
+ <text x="52" y="130.0" text-anchor="end" dominant-baseline="middle" class="chart-label">10</text>
+ <line x1="60" y1="20.0" x2="780" y2="20.0" class="chart-grid"/>
+ <text x="52" y="20.0" text-anchor="end" dominant-baseline="middle" class="chart-label">15</text>
+ <line x1="60" y1="20" x2="60" y2="350" class="chart-axis"/>
+ <line x1="60" y1="350" x2="780" y2="350" class="chart-axis"/>
+ <text x="420.0" y="395" text-anchor="middle" class="chart-title">Line Coverage (%)</text>
+ <text x="15" y="185.0" text-anchor="middle" transform="rotate(-90, 15, 185.0)" class="chart-title">Cyclomatic Complexity</text>
+ <a href="DoctorsController.php.html#58"><circle cx="666.7" cy="108.0" r="20.0" class="bubble-warning"><title>App\Controllers\DoctorsController::show — Coverage: 84.3% | Lines: 89 | Complexity: 11</title></circle></a>
+ <a href="AccountController.php.html#16"><circle cx="518.2" cy="86.0" r="18.6" class="bubble-warning"><title>App\Controllers\AccountController::index — Coverage: 63.6% | Lines: 77 | Complexity: 12</title></circle></a>
+ <a href="DoctorAuthController.php.html#172"><circle cx="60.0" cy="174.0" r="15.9" class="bubble-danger"><title>App\Controllers\DoctorAuthController::chat — Coverage: 0.0% | Lines: 56 | Complexity: 8</title></circle></a>
+ <a href="ChatController.php.html#17"><circle cx="633.3" cy="196.0" r="15.6" class="bubble-warning"><title>App\Controllers\ChatController::chatWithDoctor — Coverage: 79.6% | Lines: 54 | Complexity: 7</title></circle></a>
+ <a href="DoctorsController.php.html#197"><circle cx="650.4" cy="108.0" r="15.0" class="bubble-warning"><title>App\Controllers\DoctorsController::book — Coverage: 82.0% | Lines: 50 | Complexity: 11</title></circle></a>
+ <a href="HomeController.php.html#16"><circle cx="780.0" cy="218.0" r="14.8" class="bubble-success"><title>App\Controllers\HomeController::index — Coverage: 100.0% | Lines: 49 | Complexity: 6</title></circle></a>
+ <a href="DoctorAuthController.php.html#82"><circle cx="574.3" cy="240.0" r="13.7" class="bubble-warning"><title>App\Controllers\DoctorAuthController::panel — Coverage: 71.4% | Lines: 42 | Complexity: 5</title></circle></a>
+ <a href="AuthController.php.html#80"><circle cx="780.0" cy="328.0" r="13.1" class="bubble-success"><title>App\Controllers\AuthController::registerForm — Coverage: 100.0% | Lines: 38 | Complexity: 1</title></circle></a>
+ <a href="AuthController.php.html#125"><circle cx="60.0" cy="152.0" r="12.2" class="bubble-danger"><title>App\Controllers\AuthController::register — Coverage: 0.0% | Lines: 33 | Complexity: 9</title></circle></a>
+ <a href="AuthController.php.html#16"><circle cx="780.0" cy="328.0" r="11.6" class="bubble-success"><title>App\Controllers\AuthController::loginForm — Coverage: 100.0% | Lines: 30 | Complexity: 1</title></circle></a>
+ <a href="DoctorAuthController.php.html#17"><circle cx="780.0" cy="328.0" r="11.6" class="bubble-success"><title>App\Controllers\DoctorAuthController::loginForm — Coverage: 100.0% | Lines: 30 | Complexity: 1</title></circle></a>
+ <a href="ApiChatController.php.html#16"><circle cx="705.5" cy="218.0" r="11.4" class="bubble-warning"><title>App\Controllers\ApiChatController::sendMessage — Coverage: 89.7% | Lines: 29 | Complexity: 6</title></circle></a>
+ <a href="ApiChatController.php.html#64"><circle cx="664.8" cy="218.0" r="10.6" class="bubble-warning"><title>App\Controllers\ApiChatController::getMessages — Coverage: 84.0% | Lines: 25 | Complexity: 6</title></circle></a>
+ <a href="DoctorsController.php.html#19"><circle cx="780.0" cy="218.0" r="10.4" class="bubble-success"><title>App\Controllers\DoctorsController::index — Coverage: 100.0% | Lines: 24 | Complexity: 6</title></circle></a>
+ <a href="AuthController.php.html#53"><circle cx="465.0" cy="262.0" r="8.5" class="bubble-warning"><title>App\Controllers\AuthController::login — Coverage: 56.2% | Lines: 16 | Complexity: 4</title></circle></a>
+ <a href="DoctorAuthController.php.html#56"><circle cx="60.0" cy="262.0" r="8.2" class="bubble-danger"><title>App\Controllers\DoctorAuthController::login — Coverage: 0.0% | Lines: 15 | Complexity: 4</title></circle></a>
+ <a href="AccountController.php.html#170"><circle cx="60.0" cy="218.0" r="7.9" class="bubble-danger"><title>App\Controllers\AccountController::cancel — Coverage: 0.0% | Lines: 14 | Complexity: 6</title></circle></a>
+ <a href="AccountController.php.html#197"><circle cx="60.0" cy="218.0" r="7.6" class="bubble-danger"><title>App\Controllers\AccountController::delete — Coverage: 0.0% | Lines: 13 | Complexity: 6</title></circle></a>
+ <a href="DoctorAuthController.php.html#352"><circle cx="780.0" cy="328.0" r="4.2" class="bubble-success"><title>App\Controllers\DoctorAuthController::logout — Coverage: 100.0% | Lines: 4 | Complexity: 1</title></circle></a>
+ <a href="AuthController.php.html#182"><circle cx="780.0" cy="328.0" r="4.0" class="bubble-success"><title>App\Controllers\AuthController::logout — Coverage: 100.0% | Lines: 2 | Complexity: 1</title></circle></a>
+</svg>
+     </div>
+    </div>
+    <div class="col-md-6 dashboard-column">
+     <h3>&nbsp;</h3>
+     <p class="text-muted small">Sorted by descending CRAP (Change Risk Anti-Patterns) index.</p>
+     <div class="scrollbox">
+<table class="table">
+ <thead>
+  <tr>
+   <th>Method</th>
+   <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+   <th class="text-right">Coverage</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr><td><a href="AuthController.php.html#125">App\Controllers\AuthController::register</a></td><td class="text-right">90</td><td class="text-right">0.0%</td></tr>
+  <tr><td><a href="DoctorAuthController.php.html#172">App\Controllers\DoctorAuthController::chat</a></td><td class="text-right">72</td><td class="text-right">0.0%</td></tr>
+  <tr><td><a href="AccountController.php.html#170">App\Controllers\AccountController::cancel</a></td><td class="text-right">42</td><td class="text-right">0.0%</td></tr>
+  <tr><td><a href="AccountController.php.html#197">App\Controllers\AccountController::delete</a></td><td class="text-right">42</td><td class="text-right">0.0%</td></tr>
+  <tr><td><a href="DoctorAuthController.php.html#56">App\Controllers\DoctorAuthController::login</a></td><td class="text-right">20</td><td class="text-right">0.0%</td></tr>
+  <tr><td><a href="AccountController.php.html#16">App\Controllers\AccountController::index</a></td><td class="text-right">18.92</td><td class="text-right">63.6%</td></tr>
+  <tr><td><a href="DoctorsController.php.html#197">App\Controllers\DoctorsController::book</a></td><td class="text-right">11.71</td><td class="text-right">82.0%</td></tr>
+  <tr><td><a href="DoctorsController.php.html#58">App\Controllers\DoctorsController::show</a></td><td class="text-right">11.47</td><td class="text-right">84.3%</td></tr>
+  <tr><td><a href="ChatController.php.html#17">App\Controllers\ChatController::chatWithDoctor</a></td><td class="text-right">7.41</td><td class="text-right">79.6%</td></tr>
+  <tr><td><a href="ApiChatController.php.html#64">App\Controllers\ApiChatController::getMessages</a></td><td class="text-right">6.15</td><td class="text-right">84.0%</td></tr>
+  <tr><td><a href="ApiChatController.php.html#16">App\Controllers\ApiChatController::sendMessage</a></td><td class="text-right">6.04</td><td class="text-right">89.7%</td></tr>
+  <tr><td><a href="DoctorsController.php.html#19">App\Controllers\DoctorsController::index</a></td><td class="text-right">6</td><td class="text-right">100.0%</td></tr>
+  <tr><td><a href="HomeController.php.html#16">App\Controllers\HomeController::index</a></td><td class="text-right">6</td><td class="text-right">100.0%</td></tr>
+  <tr><td><a href="DoctorAuthController.php.html#82">App\Controllers\DoctorAuthController::panel</a></td><td class="text-right">5.58</td><td class="text-right">71.4%</td></tr>
+  <tr><td><a href="AuthController.php.html#53">App\Controllers\AuthController::login</a></td><td class="text-right">5.34</td><td class="text-right">56.2%</td></tr>
+  <tr><td><a href="AuthController.php.html#16">App\Controllers\AuthController::loginForm</a></td><td class="text-right">1</td><td class="text-right">100.0%</td></tr>
+  <tr><td><a href="AuthController.php.html#80">App\Controllers\AuthController::registerForm</a></td><td class="text-right">1</td><td class="text-right">100.0%</td></tr>
+  <tr><td><a href="AuthController.php.html#182">App\Controllers\AuthController::logout</a></td><td class="text-right">1</td><td class="text-right">100.0%</td></tr>
+  <tr><td><a href="DoctorAuthController.php.html#17">App\Controllers\DoctorAuthController::loginForm</a></td><td class="text-right">1</td><td class="text-right">100.0%</td></tr>
+  <tr><td><a href="DoctorAuthController.php.html#352">App\Controllers\DoctorAuthController::logout</a></td><td class="text-right">1</td><td class="text-right">100.0%</td></tr>
+ </tbody>
+</table>
+     </div>
+    </div>
+   </div>
+   <footer>
+    <hr/>
+    <p>
+     <small>Generated by <a href="https://github.com/sebastianbergmann/php-code-coverage" target="_top">php-code-coverage 14.1.9</a> using <a href="https://www.php.net/" target="_top">PHP 8.5.1</a> and <a href="https://phpunit.de/">PHPUnit 13.1.10</a> at Mon May 25 17:21:33 UTC 2026.</small>
+    </p>
+   </footer>
+  </div>
+ </body>
+</html>

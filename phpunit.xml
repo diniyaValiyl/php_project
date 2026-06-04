@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/autoload.php" colors="true">
+    <testsuites>
+        <testsuite name="Tests">
+            <file>tests/UserTest.php</file>
+            <file>tests/DoctorTest.php</file>
+            <file>tests/AppointmentTest.php</file>
+            <file>tests/ModelsOnlyTest.php</file>
+            <file>tests/RouterSimpleTest.php</file>
+            <file>tests/ControllerBaseTest.php</file>
+            <file>tests/ControllerTest.php</file>
+            <file>tests/DoctorsControllerSimpleTest.php</file>
+            <file>tests/HomeControllerTest.php</file>
+            <file>tests/AuthControllerTest.php</file>
+            <file>tests/AccountControllerTest.php</file>
+            <file>tests/ChatControllerTest.php</file>
+            <file>tests/DoctorAuthControllerTest.php</file>
+            <file>tests/ApiChatControllerTest.php</file>
+        </testsuite>
+    </testsuites>
+    
+    <source>
+        <include>
+            <directory>src</directory>
+        </include>
+        <exclude>
+            <directory>src/Views</directory>
+            <directory>src/Exceptions</directory>
+            <directory>src/Attributes</directory>
+            <directory>src/Middleware</directory>
+            <directory>src/WebSocket</directory>
+            <file>src/Models/Message.php</file>
+            <file>src/Core/Database.php</file>
+            <file>src/Core/Config.php</file>
+        </exclude>
+    </source>
+    
+    <coverage>
+        <report>
+            <html outputDirectory="coverage"/>
+        </report>
+    </coverage>
+</phpunit>
